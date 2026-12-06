@@ -8,7 +8,6 @@ https://github.com/0xRJDev/shikify
 https://github.com/0xtalos/365score-patches
 https://github.com/0xtalos/vibe-patches
 https://github.com/1-Felix/jimaku-patches
-https://github.com/2738720/InstaPrime-Patches
 https://github.com/2738720/tracker-network-patches
 https://github.com/2aesthetic4me/patched-up
 https://github.com/2eno/morphe-patches
@@ -566,7 +565,6 @@ https://github.com/gggg-unit/projectivy-morphe-patch
 https://github.com/gggg-unit/sdmaid-se-morphe-patch
 https://github.com/ghostknow/morphe-lihkg-patches
 https://github.com/giaaaacomo/nifty-patches-selection
-https://github.com/ginDoki19/GinArena-patch
 https://github.com/gitmyasm/Patches-
 https://github.com/gogamid/morphed
 https://github.com/gomelbelarus/plusmessenger-morphe-patches
@@ -656,7 +654,6 @@ https://github.com/kinoosaki/Kinos-Patches
 https://github.com/kiraio-moe/Lain-Patches
 https://github.com/kirihime9/morphe-patches
 https://github.com/kljjh/flyme-lyrics-patches
-https://github.com/kmmiio99o/reseam-patches
 https://github.com/kolaron/morphe-patches
 https://github.com/kondratjev/morphe-patches
 https://github.com/kubkain/kubkain-patches
@@ -851,7 +848,6 @@ https://github.com/stivencop414-bot/PatchLab
 https://github.com/suakamargas121/bookish-guacamole
 https://github.com/suakamargas121/shiny-train
 https://github.com/subenoeva/roadsync-patches
-https://github.com/sudeepcapri/morphe_patch
 https://github.com/sujaan13/spotify-scroll-lock-patches
 https://github.com/sushruth/imgur-patches
 https://github.com/testiwy268/morphe-patches
