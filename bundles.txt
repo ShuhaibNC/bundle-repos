@@ -1,6 +1,7 @@
 https://github.com/0-BlackSpectrum-0/MAL-Patches
 https://github.com/0-BlackSpectrum-0/channel-blacklist-patch
 https://github.com/020krJ/morpheArc
+https://github.com/022IE/Morphe-Connect
 https://github.com/0x0day-0wl/morphe-patches
 https://github.com/0x11DFE/morphe-patches
 https://github.com/0xJohnnyboy/morphe-patches
@@ -25,6 +26,7 @@ https://github.com/AJcubes/morphe-patches
 https://github.com/AWTMODS/AWT-Morphe
 https://github.com/AWTMODS/AWT-Patches
 https://github.com/AbShaheen184/CinemaHQ-Morphe_Patches
+https://github.com/AbShaheen184/Media-Patches
 https://github.com/Adish08/morphe-patches
 https://github.com/Adrianoowo/morphe-patches
 https://github.com/AetherMagee/xposed-patches
@@ -49,6 +51,7 @@ https://github.com/Arsylk/arsylk-patches
 https://github.com/AsrOfficialDev/Saiyan007
 https://github.com/AtomicDonuts/mydsu-morphe-patches
 https://github.com/AudioPatchLab/deezer-morphe-patches
+https://github.com/AugusDogus/gboard-hex
 https://github.com/AugusDogus/twitter-web-search
 https://github.com/AugusDogus/youtube-hold-lock
 https://github.com/Axandel/amazon-amoled-patches
@@ -79,12 +82,14 @@ https://github.com/ByXuXy88/xuxy-browser-patches
 https://github.com/C0ldF/ColfF_patches
 https://github.com/C4vla/cavla-patches
 https://github.com/Canic/twitch-morphe-patch
+https://github.com/CasketPizza/MorphePatches
 https://github.com/CasketPizza/morphe-waze-system-tts
 https://github.com/Ch4s3r/morphe-patches
 https://github.com/CharlesAttend/beeper-morphe-patch
 https://github.com/Christianzz4603/Levi-Patches
 https://github.com/Christianzz4603/benimaru-patch
 https://github.com/ChudForks/ChudPresence-Patches
+https://github.com/Clascheurduturfu/yt-session-sync
 https://github.com/ClmentCch/Richees
 https://github.com/ComoEstaisAmigos/morphe-patches
 https://github.com/CozyCode890/HoiTruyenChu-patches
@@ -93,6 +98,7 @@ https://github.com/Crispin-Oh/tablet-spoof-patches
 https://github.com/Critok/qq-lite-patches
 https://github.com/CursedXenxz/cricfy-patches
 https://github.com/Dabrogost/InfinityPlus-Patches
+https://github.com/Dabrogost/Twitch-Proxy-Patches
 https://github.com/Dan1elTheMan1el/Morphe-Patches
 https://github.com/Darkaxt/morphe-patches
 https://github.com/DasCarstel/yazio-patches
@@ -169,6 +175,7 @@ https://github.com/Insane96/Pinterest-patch
 https://github.com/JAPofc/japatch
 https://github.com/JC3901/expedia-patches
 https://github.com/JCapretta/chessable-patches
+https://github.com/JEF1056/parsec-patches
 https://github.com/JZ6/Flexboard
 https://github.com/JacksonJones2003/immersive-keyboard-patches
 https://github.com/JacksonJones2003/jacksonjones-morphe-patches
@@ -196,6 +203,7 @@ https://github.com/Just-a-lurker/facebook-morphe-patches
 https://github.com/Just-a-lurker/messenger-morphe-patches
 https://github.com/K8R8TO/kizu-morphe-patches
 https://github.com/KW1J/stremio-morphe-patches
+https://github.com/KaelY22/kael-patches
 https://github.com/Kal-xyz/viber-morphe-patches
 https://github.com/Kaysera/swiftkey-morphe-patches
 https://github.com/Kdroidwin/gaugau-morphe
@@ -226,6 +234,7 @@ https://github.com/MOD-PROD/Morphe-Patches-by-Modprod
 https://github.com/MOD-PROD/modprod-apk-creator
 https://github.com/MOD-PROD/signal-patch
 https://github.com/MORGANlTE/M-Patches
+https://github.com/MSIITS-2/AMOLED-dither-patch
 https://github.com/MaebashiRamens/mtga
 https://github.com/MangoTornado/morphe-patches-suchi
 https://github.com/Manishrdy/honista-patches
@@ -239,6 +248,7 @@ https://github.com/MiguelNinja19/miguel-morphe-patches
 https://github.com/Minecraco/Parche-facemoji
 https://github.com/MintOcha/BetterOneNote
 https://github.com/Mlkem/Morphe
+https://github.com/MoHamed-B-M/Google-phone-enhancement
 https://github.com/MojiRS/morphe-rif-patches
 https://github.com/MoonShadowKeeper/Telegram-patchesMorphe
 https://github.com/Mouchoir/sound-connect-patches
@@ -274,9 +284,14 @@ https://github.com/Pa-kon/morphe-screenshot-patches
 https://github.com/Parideboy/macrofactor-patches
 https://github.com/PawiX25/pepper-morphe-patches
 https://github.com/PerfLite/VK-Zen
+https://github.com/PerfLite/morphe-patches-MailRu
 https://github.com/PerfLite/morphe-patches-MovieLab
+https://github.com/PerfLite/morphe-patches-RuStore
+https://github.com/PerfLite/morphe-patches-RuStoreTV
+https://github.com/PerfLite/morphe-patches-YandexMail
 https://github.com/PerfLite/morphe-patches-vk-messenger
 https://github.com/PerfLite/morphe-patches-vk-video
+https://github.com/PerfLite/morphe-patches-vk-video-tv
 https://github.com/PerfLite/morphe-patches-zona
 https://github.com/Piel-M/piko-gif-patch
 https://github.com/PilaScat/pilascat-morphe-patches
@@ -288,11 +303,11 @@ https://github.com/Pirrotto/aare-patches
 https://github.com/PixelPusher247/morphe-patches
 https://github.com/Plyrs1/morphe-patches
 https://github.com/PrathxmOp/Prathxm-Patches
+https://github.com/PrathxmOp/blinkit-patches
 https://github.com/PrathxmOp/ytmusic-patches
 https://github.com/Prisoner-24601/custom-morphe-patches
 https://github.com/Prophet1218/Facebook-patches
 https://github.com/Prophet1218/Iris-patches
-https://github.com/Psyquix/Morphe-patches
 https://github.com/PyFlat-JR/Morphe-Patches
 https://github.com/Quantro100/Morphe-patches
 https://github.com/Qutaiba-Khader/stremio-ambient-patches
@@ -304,6 +319,7 @@ https://github.com/REP-Julian/Morphe-Patches
 https://github.com/RVZO6/rvzo-patches
 https://github.com/RabehX/rabehx-patches
 https://github.com/Rafaello0/RealmeLink-Plus
+https://github.com/RainbowGravity/firefox-accent-patches
 https://github.com/Rajdave69/rajs-morphe-patches
 https://github.com/RamazanBerk20/SpolierBlock
 https://github.com/Ramik4/rlx-patches
@@ -312,6 +328,7 @@ https://github.com/RayBourn/medium
 https://github.com/Razor573/mika2-morphe-patches
 https://github.com/RebuildXoxo/kicker-patches
 https://github.com/ReemX/morphe-me-patches
+https://github.com/RenatoKR/renato-androidtv-patches
 https://github.com/Rico957/timetree-ads-patch
 https://github.com/RikoDEV/morphed-pl
 https://github.com/RikuKunMS2/morphe-youtube-xr-patches
@@ -341,6 +358,8 @@ https://github.com/Sayan201/jellyfinsta-morphe
 https://github.com/Seobject/Seobject-patches
 https://github.com/Ser1-1y/nyandex
 https://github.com/Seregaosm66pon/morphe-patches-adblockify
+https://github.com/Sergeydigl3/mattermost-trust-patches
+https://github.com/Sevoni/caves-patches
 https://github.com/Sfehhrths/ekispert-morphe-patches
 https://github.com/Shahriar-0/Telegram-X-Morphe
 https://github.com/SharkyA7/Rainbow-Condo-Patches
@@ -382,6 +401,8 @@ https://github.com/TheDefaultState/meowdoku-patches
 https://github.com/TheRealCrazyfuy/abeja-morphe-patches
 https://github.com/TheSilencer97/custom-patches
 https://github.com/Thewanwan/bestapp
+https://github.com/TobiasZero/TobiasZero-patches
+https://github.com/TomasNv07/SpotAdX
 https://github.com/Tomveloper/libby-patches
 https://github.com/TorbenStriegel/morphe-patches-custom
 https://github.com/Tornillo2/movistar-block-ads-morphe
@@ -404,12 +425,14 @@ https://github.com/VipinVIP/railone-patches
 https://github.com/VitaTaf/mxplayer
 https://github.com/Voltagia/dual-screen-patches
 https://github.com/VoltoxderEchte/waze-gearslip-morphe-patch
+https://github.com/Vtsalparmar/blinkit-lit-morphe-patches
 https://github.com/Vtsalparmar/blinkit-morphe-patches
 https://github.com/WZSE/aapam-patches
 https://github.com/WaggBR/Wagg13Patch_Morphe
 https://github.com/WalkTheEarth/morphe-ytvr-patches
 https://github.com/Wouter0100/Morphe-Patches
 https://github.com/Woyken/reolink-morphe-patches
+https://github.com/WunderWungiel/morphe-patches
 https://github.com/XBadFellaX/BadFella-Patches
 https://github.com/XTapped/morphe-patches
 https://github.com/XXLC/grok-morphe-patches
@@ -423,6 +446,7 @@ https://github.com/Z-drgon/morphe-patches
 https://github.com/Zanuaimi/UniPatches
 https://github.com/ZevroGD/ZevroPatches
 https://github.com/Zioyre/gboard-rambler-custom-endpoint
+https://github.com/Zioyre/gemini-task-mode-unlock
 https://github.com/ZoomSass/Mighty-Morphing
 https://github.com/ZuricZ/streamio-cast
 https://github.com/aaayd/waze-custom-patches
@@ -437,6 +461,7 @@ https://github.com/adriviciano/morphe-patch-lunar-edge
 https://github.com/aelrased/OscarTV-Patches
 https://github.com/aeongdesu/seamless-patches
 https://github.com/agrokenga/morphe-patches
+https://github.com/ahmed-elbasyony123/settings-lock-patche
 https://github.com/ahmedyarub/morphe-patches
 https://github.com/aic0d3r/oxbow
 https://github.com/aidancrane/reddit-default-browser-patch
@@ -514,6 +539,7 @@ https://github.com/brainage04/XAgeRestrictionFixer
 https://github.com/brandonp2412/instagram-follow-recommendations
 https://github.com/brandonp2412/instagram-notification-nudges
 https://github.com/brandonp2412/instagram-patches
+https://github.com/brdao59/pinterest-shuffle
 https://github.com/brealorg/breal-morphe-patches
 https://github.com/brosssh/morphe-patches
 https://github.com/browzomje/browzomje-patches
@@ -566,6 +592,7 @@ https://github.com/dawidd612/dudeks-morphe-patches
 https://github.com/dballagi/load-morphe-patches
 https://github.com/debakarr/morphe-patches
 https://github.com/deernet/Patched_APKs_by_Claude
+https://github.com/deltaxsingh/Voice-Patches
 https://github.com/dh6k/morphe-patches
 https://github.com/dhrubonai/morphe-patches
 https://github.com/dieroboter/morphe-patches
@@ -648,6 +675,7 @@ https://github.com/heltonricardo/morphe-patches
 https://github.com/hemk651/meta-patches
 https://github.com/henr1klmb/db-navigator-patches
 https://github.com/henr1klmb/henr1k-patches
+https://github.com/henry10100/Fujifilm-app
 https://github.com/heval99/Heval-Morphe-Patches
 https://github.com/hexberk/VK-IM
 https://github.com/heyymichii/michii-patches
@@ -730,6 +758,7 @@ https://github.com/kirihime9/morphe-patches
 https://github.com/kljjh/flyme-lyrics-patches
 https://github.com/kolaron/morphe-patches
 https://github.com/kondratjev/morphe-patches
+https://github.com/kryptobolt07/tweakbox-patches
 https://github.com/kubkain/kubkain-patches
 https://github.com/kuchingneko28/ipusnas-patches
 https://github.com/kuntal-devrat/Melo
@@ -779,9 +808,15 @@ https://github.com/meridianfresco/morphe-meta-patches
 https://github.com/mfietz/morphe-patches
 https://github.com/mich-de/openlauncher
 https://github.com/mich111discord/MightyMichs-Patches
+https://github.com/michalzembron/michal-morphe-patches
 https://github.com/miercolesv/miercolesv-patches
+https://github.com/miercolesv/tracker-neutralizer
+https://github.com/minh-quann/buwin-gboard-patches
+https://github.com/minh-quann/buwin-tiktok-patches
 https://github.com/mirbyte/morphe-patches
 https://github.com/mjyoke1111/gphotos-ultimate
+https://github.com/mjyoke1111/mjyoke-morphe-patches
+https://github.com/mjyoke1111/x-enhanced
 https://github.com/mmenzyns/morphe-patches
 https://github.com/mnhqngl/quang-patches
 https://github.com/mohamedamrnady/anghami-patches
@@ -794,8 +829,10 @@ https://github.com/mvaishak/letterboxd-morphe-patches
 https://github.com/mwbra130/Retro-Bowl-College
 https://github.com/mxkrgt/dbtcoach-morphe-patches
 https://github.com/myvoow/LiquidMusic
+https://github.com/n3xyr/nexyr-morphe-patches
 https://github.com/na-x-ril/naxril-patches
 https://github.com/na-x-ril/onlynazril-patches
+https://github.com/namecallfilter/atsu11
 https://github.com/nanbeimerco/Panta-Morphe
 https://github.com/nataphonk/jb-patches
 https://github.com/nawszym/simon-morphe
@@ -821,6 +858,7 @@ https://github.com/nullfieldloop/rifpatch
 https://github.com/nullroute3/morphe-patches
 https://github.com/o0b/morphe-patches
 https://github.com/ocel07/kmaps-nav-patches
+https://github.com/official-Arvind/Jigar-Morphe
 https://github.com/oscski/morphe-patches
 https://github.com/osirisad/teamSnap-patches
 https://github.com/otonieru/youtube-density-omoda
@@ -839,6 +877,7 @@ https://github.com/pholcroft/uk-tv-morphe-patches
 https://github.com/picarica/My-moprhe-patches
 https://github.com/pigfoot/morphe-patches
 https://github.com/pilahito/atresplayer-patches
+https://github.com/pitxyqq/spicetify-israel-theme-mobile
 https://github.com/pixincreate/morpheus
 https://github.com/pixkk/pixkk-patches
 https://github.com/pmaxhogan/vantage-patches
@@ -848,6 +887,7 @@ https://github.com/polka-bear/morphe-patches
 https://github.com/pomee4/morphe-patches
 https://github.com/pomee4/waze-audio-patches
 https://github.com/povloper/reseam-patches
+https://github.com/prat89/Widgetify-Patches
 https://github.com/prat89/Yi-Home-Patches
 https://github.com/quangmach/waze-minimize-search-bar
 https://github.com/quantavil/edge-morphe-patches
@@ -867,6 +907,7 @@ https://github.com/rathmerdominik/nick-patches
 https://github.com/ravhirizaldi/navhi-morphe-patches
 https://github.com/ray1997/morphe-patches
 https://github.com/realcyberwash/max-patches
+https://github.com/realryo1/realryo1-x-patches
 https://github.com/redcatxus/PinSpoof
 https://github.com/rhubarbshoelaces/morphe-patches
 https://github.com/richomeless/Dialer
@@ -900,7 +941,9 @@ https://github.com/saieshshirodkar/saiesh-morphe-patches
 https://github.com/saigauthamr/tao-patches
 https://github.com/saiyupunch/sai-patches
 https://github.com/sakarie9/BiliRoamingM
+https://github.com/saleh536000/oneplus-ir-patches
 https://github.com/salihefee/moonreader-regional-patches
+https://github.com/salivo/moje-pmdp-patches
 https://github.com/salmanbappi/Quwis-Patches
 https://github.com/saneclacibos19/Anixart-patches
 https://github.com/sarvottam99/SARVO-Patches
@@ -917,6 +960,7 @@ https://github.com/semicoloncolonel/mobile-enhancement-patches
 https://github.com/semicoloncolonel/mobile-morphe-patches
 https://github.com/semicoloncolonel/tv-morphe-patches
 https://github.com/semicoloncolonel/tv-stream-patches
+https://github.com/senatorhaa/morphe-patches
 https://github.com/serajr/x-twitter-patches
 https://github.com/sevenzip2/books-piko
 https://github.com/sftsang/sportsnet-patches
@@ -958,7 +1002,10 @@ https://github.com/sunbird-tools/morphe-patches
 https://github.com/supSugam/edits-morphe-patches
 https://github.com/sushruth/imgur-patches
 https://github.com/svenit/duoauto-patches
+https://github.com/syrupderg/ReX
+https://github.com/syrupderg/TekelSilen
 https://github.com/t1224-dev/twitcasting-patches
+https://github.com/tedcook94/pebble-patches
 https://github.com/testiwy268/morphe-patches
 https://github.com/tgw314/piko-ja-units
 https://github.com/the-nelsonator/custom-morphe-patches
@@ -1011,6 +1058,7 @@ https://github.com/vinceTheProgrammer/sticknodes-patches
 https://github.com/vippium/brokenn-patches
 https://github.com/vipulog/ezykam-patches
 https://github.com/visionxstream99-mod/RJ-reseam-patches
+https://github.com/viswanathanTJ/ytmusic-hq-patches
 https://github.com/vladon/morphe-patches-navi
 https://github.com/vortexnode/GboardSamsung
 https://github.com/vortexnode/SBrowserX
@@ -1032,9 +1080,11 @@ https://github.com/wonjoonSeol-WS/morphe-patches
 https://github.com/x00rb/PatchAnuku
 https://github.com/xD33m/watchtime-tracker-patches
 https://github.com/xPersei/reseam-patches
+https://github.com/xacnio/yamako-patches
 https://github.com/xboyrex/rex-ig-lite
 https://github.com/xhyxfxxc/tx-public-patches
 https://github.com/xiliav/bens-morphe-patches
+https://github.com/xneonnick/super-duper-octo-enigma
 https://github.com/xob0t/morphe-patches
 https://github.com/xxxR3Dxxx/R3D-PatchLab
 https://github.com/yann-soliman/morphe-patches
