@@ -48,6 +48,7 @@ https://github.com/Aorus22/twitter-bookmarker
 https://github.com/Apostolique/apos-morphe-patches
 https://github.com/Arkert/arkert-patches
 https://github.com/Arsylk/arsylk-patches
+https://github.com/Ashishsri2018/quickedit-patches
 https://github.com/AsrOfficialDev/Saiyan007
 https://github.com/AtomicDonuts/mydsu-morphe-patches
 https://github.com/AudioPatchLab/deezer-morphe-patches
@@ -156,7 +157,6 @@ https://github.com/HSlightsteel/slight-patches
 https://github.com/HagiaHaya/morphe-patches
 https://github.com/HaiGH-Space/morphe-patches
 https://github.com/Hari-sys786/telegram-patches
-https://github.com/HelioFloxZ/HelioFloxZ-Patches
 https://github.com/HellLord77/media-patches
 https://github.com/HellveticaStandard/HellveticaPatches
 https://github.com/Hepolise/LuckyToolPatches
@@ -698,7 +698,6 @@ https://github.com/hyperstown/maps-patches
 https://github.com/hyzor/hyzor-morphe-patches
 https://github.com/hzbutcoding/sn-patching
 https://github.com/iAmGodKiller/M3-Redesign
-https://github.com/iSoFe/cinemana-morphe-patches
 https://github.com/iamhoshino/HoshinoExtraPatches
 https://github.com/iamhoshino/HoshinoPatches
 https://github.com/icysymmetra/tiktok-patches-for-morphe
@@ -986,7 +985,6 @@ https://github.com/southstar21dev/southstar21-patches
 https://github.com/spicetify/morphe-patches
 https://github.com/spookyexe/morphe-patches
 https://github.com/springfurst/morphe-patches
-https://github.com/sqzass/patches
 https://github.com/srinath1848/nobrokerhood-patches
 https://github.com/srwi/gintype
 https://github.com/ssch71/wear-patches
