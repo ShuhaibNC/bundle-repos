@@ -124,6 +124,7 @@ https://github.com/Dyskal/morphe-yt-music-discord-rpc
 https://github.com/EagerGoose32/jaybyte-morphe-patches
 https://github.com/Educal72/educal-patches
 https://github.com/ElectroHeavenVN/morphe-patches
+https://github.com/ElectroUndead/GboardSamsung-GigaAM-Patches
 https://github.com/ElectroUndead/SwiftKey-GigaAM-Offline-Voice
 https://github.com/EnesCevikdogan/LiquidMusic
 https://github.com/Entree3k/Morning-Entree-Patches
@@ -132,6 +133,7 @@ https://github.com/ErnestTrung/x-filter
 https://github.com/Error404rt/Anixart-patches
 https://github.com/Error404rt/DOS
 https://github.com/EryrizalH/Morphe-patch-Siagatani
+https://github.com/Ezorith/ezorith-patches
 https://github.com/FarhanZafarr-9/myzong-patches
 https://github.com/Finn013/graff-patches
 https://github.com/FinzoYFunzo/kyt-patches
@@ -156,7 +158,9 @@ https://github.com/HASANALI117/castle-busters-patches
 https://github.com/HSlightsteel/slight-patches
 https://github.com/HagiaHaya/morphe-patches
 https://github.com/HaiGH-Space/morphe-patches
+https://github.com/HaoDH/vbook-patche
 https://github.com/Hari-sys786/telegram-patches
+https://github.com/HelioFloxZ/bestest-patches
 https://github.com/HellLord77/media-patches
 https://github.com/HellveticaStandard/HellveticaPatches
 https://github.com/Hepolise/LuckyToolPatches
@@ -165,6 +169,7 @@ https://github.com/Hinatara/morphe-arcore-patches
 https://github.com/Hiosdra/morphe-patches
 https://github.com/HvQ/eksi-morphe
 https://github.com/IHAIVAL/Shortsrep
+https://github.com/Idoatelunch/Craft
 https://github.com/Idoatelunch/NeoFilm-patches
 https://github.com/Ikuradachi/Onmitsu
 https://github.com/ImEnigma2x0/morphe-maloja-patch
@@ -508,6 +513,7 @@ https://github.com/atharvsshete/lumen
 https://github.com/ausamnco/gboard-enc-patches
 https://github.com/avano/morphe-patches
 https://github.com/awang-karisma/my-patches
+https://github.com/awesome-vaibhav-07/Crunchyroll-Evolved
 https://github.com/ayanrajpoot10/morphe-patches
 https://github.com/ayushtnm/gmscore-patches
 https://github.com/azain47/blackmagic-camera-patches
@@ -675,8 +681,8 @@ https://github.com/heltonricardo/morphe-patches
 https://github.com/hemk651/meta-patches
 https://github.com/henr1klmb/db-navigator-patches
 https://github.com/henr1klmb/henr1k-patches
-https://github.com/henry10100/Fujifilm-app
 https://github.com/heval99/Heval-Morphe-Patches
+https://github.com/hexain99/morphe-patches
 https://github.com/hexberk/VK-IM
 https://github.com/heyymichii/michii-patches
 https://github.com/hfbauman/morphe-patches
@@ -772,7 +778,6 @@ https://github.com/lennyRBLX/apk-patches
 https://github.com/leverageinventions/GboardCustomization
 https://github.com/leverageinventions/GboardTweaks
 https://github.com/liammc3004/youclient
-https://github.com/lildanlid1/Cordly
 https://github.com/liongalahad/liongalahad-nuviotv-morphe-patches
 https://github.com/liongalahad/liongalahad-stremio-morphe-patches
 https://github.com/liongalahad/morphe-patches
@@ -839,6 +844,7 @@ https://github.com/needfish/channel-blocker-patches
 https://github.com/neoKushan/smortthings
 https://github.com/newuser7171/telegram-morphe-patches-
 https://github.com/ngkbthg/facebook-lite-morphe
+https://github.com/nguoiquanli/nql-patches
 https://github.com/nibih/morphe-patches
 https://github.com/nickcomua/airofit-pro2-morphe-patches
 https://github.com/nikhilbadyal/nik-morphe-patches
@@ -920,6 +926,7 @@ https://github.com/rikunode/nicoid-re-extra-patches
 https://github.com/rikunode/pupil-swipe-disable-patches
 https://github.com/rikunode/x-feed-cleanup-patches
 https://github.com/rimixyz/morphe-patches
+https://github.com/rlauuzo/bliola-patches
 https://github.com/romanchukg-cloud/maps-automotive-for-byd-patches
 https://github.com/rudrakshrajpurohit417-sketch/RJ-reseam-patches
 https://github.com/rushiforai/morphe-patches
@@ -990,6 +997,7 @@ https://github.com/srwi/gintype
 https://github.com/ssch71/wear-patches
 https://github.com/steeepaaaan/pdalife-morphe-patches
 https://github.com/sti-233/BiliRoamingX
+https://github.com/stimfree/fastic-patches
 https://github.com/stivencop414-bot/Morphe-Vix-Patches
 https://github.com/stivencop414-bot/PatchLab
 https://github.com/suakamargas121/bookish-guacamole
@@ -1032,6 +1040,7 @@ https://github.com/trimpsuz/morphe-patches
 https://github.com/tristan23612/tristan-patches
 https://github.com/trulow/sync-reddit-fixes
 https://github.com/trustosas/morphe-patches
+https://github.com/tshrwbl/morphe-detox-patches
 https://github.com/twelvehouse/gboard-ios-style-jp-en-morphe-patches
 https://github.com/uberhalit/AAWireless-ungoogled
 https://github.com/umo84/umo84-patches
