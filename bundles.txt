@@ -6,6 +6,7 @@ https://github.com/0x0day-0wl/morphe-patches
 https://github.com/0x11DFE/morphe-patches
 https://github.com/0xJohnnyboy/morphe-patches
 https://github.com/0xRJDev/shikify
+https://github.com/0xc1c4da/private-sofabaton-app
 https://github.com/0xtalos/365score-patches
 https://github.com/0xtalos/vibe-patches
 https://github.com/1-Felix/jimaku-patches
@@ -73,6 +74,7 @@ https://github.com/Berkelyum9/reddit-nsfw-only
 https://github.com/BerryMix/berrymix-patches
 https://github.com/BholeyKaBhakt/android-patches-xtra
 https://github.com/BillyCool/BlackBirdTools
+https://github.com/Blabbleu/blockout-morphe-patches
 https://github.com/BlueDragon4251/tiktok-patches-for-morphe
 https://github.com/BrayDog2010/morphe-patches
 https://github.com/Brokoli5191/geotrivia-morphe-patches
@@ -96,6 +98,7 @@ https://github.com/ComoEstaisAmigos/morphe-patches
 https://github.com/CozyCode890/HoiTruyenChu-patches
 https://github.com/Cr0w4444/zoho-notebook-morphe-patches
 https://github.com/Crispin-Oh/tablet-spoof-patches
+https://github.com/CrispyToken/crispytoken-morphe-patches
 https://github.com/Critok/qq-lite-patches
 https://github.com/CursedXenxz/cricfy-patches
 https://github.com/Dabrogost/InfinityPlus-Patches
@@ -426,7 +429,6 @@ https://github.com/VenusIsJaded/Prathxm-Patches
 https://github.com/VenusIsJaded/Venus-Patches
 https://github.com/VexingVertigo/spicetify-sandbox
 https://github.com/VinkyV/AppleMusicPatches
-https://github.com/VipinVIP/railone-patches
 https://github.com/VitaTaf/mxplayer
 https://github.com/Voltagia/dual-screen-patches
 https://github.com/VoltoxderEchte/waze-gearslip-morphe-patch
@@ -712,6 +714,7 @@ https://github.com/ilikeadofai/vocacolle-morphe-patches
 https://github.com/ilikeadofai/vocacolle-reseam-patches
 https://github.com/ilko-nikolov/morphe-reddit-phonelink-patches
 https://github.com/iloxmn/MorphePatches
+https://github.com/imursatyam/firetv-youtube-patches
 https://github.com/indrastorms/dropped-patches
 https://github.com/ineednotitle/Proteus-Patches
 https://github.com/ingoau/huddlefm
@@ -984,6 +987,7 @@ https://github.com/sjshb57/pairip-patches
 https://github.com/sk1nnnny/morphe-patche
 https://github.com/skmedix/Neptune-Patches
 https://github.com/sloewhite/sync-patch
+https://github.com/smacur/Barepatch
 https://github.com/smartworldarafath/Gboard_Pro
 https://github.com/smtgpm/morphe-patches-smtgpm
 https://github.com/snowyegret23/morphe-patches
@@ -1008,16 +1012,15 @@ https://github.com/sunbird-tools/morphe-patches
 https://github.com/supSugam/edits-morphe-patches
 https://github.com/sushruth/imgur-patches
 https://github.com/svenit/duoauto-patches
-https://github.com/syrupderg/ReX
 https://github.com/syrupderg/TekelSilen
 https://github.com/t1224-dev/twitcasting-patches
+https://github.com/tdortman/morphe-patches
 https://github.com/tedcook94/pebble-patches
 https://github.com/testiwy268/morphe-patches
 https://github.com/tgw314/piko-ja-units
 https://github.com/the-nelsonator/custom-morphe-patches
 https://github.com/theabhishekbhujang/morphe-patches
 https://github.com/thebugsmith/bugsmith-morphe-patches
-https://github.com/thegibbonn/morphe-patches-anilili
 https://github.com/theodotdot/niagara-left-patches
 https://github.com/theol-git/morphe-patches
 https://github.com/thititongumpun/c5-patches
